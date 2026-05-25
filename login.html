@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login | NLP APP</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="auth-container">
+      <div class="form-panel">
+        <div class="form-card">
+          <div class="card-logo">
+            <div class="card-logo-mark">NLP</div>
+            <div class="card-logo-text">App Workspace</div>
+          </div>
+
+          <h2>Welcome Back</h2>
+          <p class="subtitle">
+            Enter your credentials to access your semantic models.
+          </p>
+
+          <form id="loginForm" method="POST" action="">
+            <div class="input-group">
+              <label for="email">Email Address</label>
+              <div class="input-wrapper">
+                <svg
+                  class="icon"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M16 12a4 4 0 10-8 0 4 4 0 008 0zm0 0v1.5a2.5 2.5 0 005 0V12a9 9 0 10-9 9m4.5-1.206a8.959 8.959 0 01-4.5 1.207"
+                  ></path>
+                </svg>
+                <input
+                  type="email"
+                  name="email"
+                  id="email"
+                  placeholder="researcher@nlp.app"
+                  required
+                />
+              </div>
+            </div>
+
+            <div class="input-group">
+              <label for="password">Password</label>
+              <div class="input-wrapper">
+                <svg
+                  class="icon"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"
+                  ></path>
+                </svg>
+                <input
+                  type="password"
+                  name="password"
+                  id="password"
+                  placeholder="••••••••"
+                  required
+                />
+
+                <button
+                  type="button"
+                  class="btn-toggle-pwd"
+                  onclick="toggleVisibility('password', this)"
+                  title="Password hidden"
+                  aria-label="Password hidden"
+                >
+                  <svg
+                    width="20"
+                    height="20"
+                    fill="none"
+                    stroke="currentColor"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="M13.875 18.825A10.05 10.05 0 0112 19c-4.478 0-8.268-2.943-9.543-7a9.97 9.97 0 011.563-3.029m5.858.908a3 3 0 114.243 4.243M9.878 9.878l4.242 4.242M9.88 9.88l-3.29-3.29m7.532 7.532l3.29 3.29M3 3l3.59 3.59m0 0A9.953 9.953 0 0112 5c4.478 0 8.268 2.943 9.543 7a10.025 10.025 0 01-4.132 5.411m0 0L21 21"
+                    ></path>
+                  </svg>
+                </button>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <label class="checkbox-label">
+                <input type="checkbox" name="remember" checked /> Remember me
+              </label>
+              <a href="#" class="link-subtle">Forgot Password?</a>
+            </div>
+
+            <button type="submit" class="btn-submit">Sign In</button>
+          </form>
+
+          <div class="form-footer">
+            Don't have an account?
+            <a href="register.html" class="page-link">Create one now</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="brand-panel">
+        <canvas id="networkCanvas"></canvas>
+        <div class="floating-elements">
+          <div class="nlp-bubble nb-1">Tokenization</div>
+          <div class="nlp-bubble nb-2">Transformers</div>
+          <div class="nlp-bubble nb-3">LLMs</div>
+          <div class="nlp-bubble nb-4">Sentiment Analysis</div>
+          <div class="nlp-bubble nb-5">Embeddings</div>
+        </div>
+        <div class="brand-content">
+          <h1 class="brand-name">NLP.</h1>
+          <div class="brand-sub">Language Engine</div>
+          <div class="brand-divider"></div>
+          <p class="brand-tagline">
+            Start your journey into deep semantic analysis. Build, train, and
+            deploy models instantly.
+          </p>
+        </div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
